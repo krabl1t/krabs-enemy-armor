@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "krabs_enemy_armor",
+  "version": "${version}",
+  "name": "Krabs-EnemyArmor",
+  "description": "Shows the armor durability of nearby players, using only what the server sends your client.",
+  "authors": ["Krabs"],
+  "license": "MIT",
+  "icon": "assets/krabs_enemy_armor/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.krabs.enemyarmor.client.KrabsClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
